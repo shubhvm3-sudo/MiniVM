@@ -92,7 +92,7 @@ public class VMContext{
 
     //Execution Controller & Gas/Step Limiter
 
-    public void tickSteps(){
+    public void tickStep(){
         stepsTaken++;
         if(stepsTaken>maxSteps){
             throw new ExecutionTimeoutException(maxSteps);
